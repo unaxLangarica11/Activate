@@ -1,0 +1,82 @@
+/* Estilos propios de Actívate (se cargan después de Pico.css, así que lo sobrescriben) */
+
+h1 {
+    color: #e53935;
+}
+
+/* Enlace del menú de la página en la que estamos */
+nav [aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--pico-muted-color);
+}
+
+/* Rejilla de tarjetas */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: var(--pico-spacing);
+    margin-bottom: var(--pico-spacing);
+}
+
+.activity-card {
+    margin: 0;
+}
+
+.activity-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+
+.activity-card__category {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+}
+
+.activity-card--featured {
+    border-top: 4px solid #e53935;
+}
+
+/* Botones Editar / Borrar en línea */
+.actions {
+    display: flex;
+    gap: var(--pico-spacing);
+    align-items: center;
+    margin-bottom: var(--pico-spacing);
+}
+
+.actions form {
+    margin: 0;
+}
+
+/* Mensajes flash (partials/flash.blade.php) */
+.flash {
+    padding: var(--pico-spacing);
+    margin-bottom: var(--pico-spacing);
+    border-radius: var(--pico-border-radius);
+}
+
+.flash--success {
+    background: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+    color: #1b5e20;
+}
+
+/* Errores de validación bajo cada campo */
+.field-error {
+    display: block;
+    margin-top: -0.5rem;
+    margin-bottom: var(--pico-spacing);
+    color: var(--pico-del-color);
+}
+
+/* Mensajes de contacto sin leer, destacados */
+tr.unread td {
+    font-weight: bold;
+}

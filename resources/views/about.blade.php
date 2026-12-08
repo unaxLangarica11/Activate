@@ -1,11 +1,5 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="utf-8">
-    <title>Sobre {{ config('app.name') }}</title>
-</head>
-<body>
+<x-layout title="Sobre nosotros">
     <h1>Sobre {{ config('app.name') }}</h1>
-    <p>Nombre leído de la configuración: {{ config('app.name') }}</p>
-</body>
-</html>
+    <p>{{ config('app.name') }} es la aplicación para descubrir y apuntarte a las actividades del centro: talleres, charlas, excursiones y deporte.</p>
+    <p><small>Nombre leído de la configuración: {{ config('app.name') }}</small></p>
+</x-layout>
